@@ -27,4 +27,4 @@ std = ["serde?/std", "sha3?/std"]
 [dependencies]
 ethdigest-macros = { version = "0.2.0", path = "macros", optional = true }
 serde = { version = "1", default-features = false, optional = true }
-sha3 = { version = "0.10", default-features = false, optional = true }
+sha3 = { version = "0.11", default-features = false, optional = true }
