@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has moved to https://github.com/nlordell/ethprim-rs/tree/main/ethdigest.
+
 # Implementation of Ethereum 32-byte digests for Rust.
 
 This crate provides a `Digest` type for representing Ethereum 32-byte digests.
